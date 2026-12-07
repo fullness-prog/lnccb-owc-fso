@@ -1,7 +1,7 @@
-# LNC-CB: Loss-Noise Coupled Capacity-BER model for OWC and FSO links
+****# LNC-CB: Loss-Noise Coupled Capacity-BER model for OWC and FSO links
 
 Solution repository for the CPE 505 group report **"Optical Wireless Communications (OWC) and Free-Space Optics (FSO): Architectures, Channel Modeling, and an Integrated Loss-BER Capacity Framework"** (Group 9, December 2026).
-Supervisor: Prof. (Mrs.) E.M Dahunsi, Computer Engineering.
+Supervisor: Prof. (Mrs.) F.M Dahunsi, Computer Engineering.
 
 Group 9: Igili-Andrew Fullness, Adekunle Peter Oluwadarasimi, Anthony Daniel Ugonna, Olatona Excellent Adeolu, Olorungbon Daniel Richard.
 
@@ -52,3 +52,4 @@ Required SNR at BER 1e-9: 15.6, 25.0, 32.3 and 38.9 dB for 2, 4, 8 and 16 levels
 ## Important note
 
 All results are analytical evaluations with assumed parameter values. They are illustrative and are not measurements or network simulations.
+****
